@@ -13,11 +13,11 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: WIP
+title: 嘰哩呱啦
 email: xuan94357@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Another universe for thinking and writing.
-twitter_username: username
+# twitter_username: username
 github_username: yxuan0329
 minimal_mistakes_skin: default
 search: true
@@ -56,9 +56,9 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : YH Liang
+  name   : 老梁賣呱
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  bio    : "喜歡畫畫、閱讀，這裡是隨便嘰哩呱啦的地方"
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
@@ -71,7 +71,7 @@ author:
       url: "https://github.com/"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+      url: "https://instagram.com/lianguage.art/"
 
 footer:
   links:
@@ -83,7 +83,7 @@ footer:
       url: "https://github.com/"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+      url: "https://instagram.com/lianguage.art/"
 
 defaults:
   # _posts
